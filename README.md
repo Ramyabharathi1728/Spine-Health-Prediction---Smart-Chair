@@ -1,4 +1,4 @@
-# Bone Health Prediction System
+# Spine Bone Health Prediction System
 
 A Python desktop application for assessing sitting posture and potential spinal health risks using accelerometer readings, sitting duration, pressure, temperature and humidity. The system uses mathematical calculations and rule-based scoring to generate risk classifications and corrective recommendations.
 
